@@ -1,6 +1,6 @@
 # Skills
 
-Personal agent skills (`SKILL.md` folders) that work in Claude Code, Codex, and other tools that read the [Agent Skills](https://agentskills.io) format.
+My personal agent skills: the ones I use day to day in my own dev setup with Claude Code and Codex. Shared as-is in case they're useful to anyone else.
 
 | Skill | What it does |
 | --- | --- |
