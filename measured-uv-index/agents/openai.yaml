@@ -1,0 +1,3 @@
+interface:
+  display_name: "Measured UV Index"
+  short_description: "Check live UV and graph measured versus projected UV"
