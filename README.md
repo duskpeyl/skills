@@ -1,6 +1,6 @@
-# Claude skills
+# Skills
 
-Personal [Agent Skills](https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview) for Claude Code (and other tools that read `SKILL.md`).
+Personal agent skills (`SKILL.md` folders) that work in Claude Code, Codex, and other tools that read the [Agent Skills](https://agentskills.io) format.
 
 | Skill | What it does |
 | --- | --- |
@@ -9,9 +9,14 @@ Personal [Agent Skills](https://docs.claude.com/en/docs/agents-and-tools/agent-s
 
 ## Install
 
-Copy a skill folder into `~/.claude/skills/` (personal) or `.claude/skills/` in a project, then invoke it with `/skill-name` or let Claude pick it up from its description.
+Copy a skill folder into your tool's skills directory:
+
+- **Claude Code:** `~/.claude/skills/` (personal) or `.claude/skills/` in a project
+- **Codex:** `~/.codex/skills/`
+
+Then invoke it by name (for example `/measured-uv-index`) or let the agent pick it up from its description.
 
 ## Notes
 
-- `measured-uv-index` scripts need Windows PowerShell (the graph script uses `System.Drawing`). UV data is courtesy of [ARPANSA](https://uvdata.arpansa.gov.au/); the graph uses the undocumented API behind their official live chart.
+- `measured-uv-index` scripts need Windows PowerShell (the graph script uses `System.Drawing`). UV data is courtesy of [ARPANSA](https://uvdata.arpansa.gov.au/); the graph uses the undocumented API behind their official live chart. `agents/openai.yaml` is Codex display metadata.
 - `cronometer-custom-food` drives the Cronometer website through whatever browser tool is available; it never signs in for you.
