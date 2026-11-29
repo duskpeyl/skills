@@ -20,7 +20,7 @@ Cronometer's quick "describe it and it's logged" features (Photo Log, Voice Log)
 ### 1. You ask
 
 ```text
-Save a large taro milk tea from Sharetea, 50% sugar, less ice, with boba, to my Cronometer custom foods.
+Save a large Gong Cha Brown Sugar Fresh Milk & Brown Sugar Pearls, less ice, with milk foam on top, to my Cronometer custom foods.
 ```
 
 ### 2. It reports back, and marks which figures are estimates
